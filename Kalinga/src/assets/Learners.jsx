@@ -2,7 +2,7 @@ import { useState } from "react";
 
 const GRADES = ["All", "Grade 1", "Grade 2", "Grade 3", "Grade 4", "Grade 5", "Grade 6"];
 const inputCls =
-  "w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20 disabled:bg-slate-50 disabled:text-slate-400";
+  "w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20 disabled:bg-slate-50 disabled:text-slate-400";
 
 const fmtDate = (d) =>
   d ? new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
@@ -137,7 +137,7 @@ export default function Learners({
       <div className="mx-auto max-w-5xl space-y-6">
         <header>
           <h1 className="text-[22px] font-bold tracking-tight text-slate-900">Learners</h1>
-          <p className="mt-1 text-[13px] text-slate-500">
+          <p className="mt-1 text-sm text-slate-500">
             {learners.length} enrolled {learners.length === 1 ? "pupil" : "pupils"}. Search by name or LRN.
           </p>
         </header>
@@ -182,7 +182,7 @@ export default function Learners({
           </button>
 
           {!filtered.length ? (
-            <p className="mt-6 border-t border-slate-100 py-10 text-center text-[13px] text-slate-400">
+            <p className="mt-6 border-t border-slate-100 py-10 text-center text-sm text-slate-400">
               No learners to display.
             </p>
           ) : (
@@ -252,7 +252,7 @@ export default function Learners({
                     {isExpanded && (
                       <div className="mt-4 space-y-3">
                         <div className="rounded-lg border border-slate-200/70 border-l-[3px] border-l-[#d97706] bg-[#f4f6f9] p-4">
-                          <h4 className="text-[13px] font-bold text-slate-900">Cases in {syLabel}</h4>
+                          <h4 className="text-sm font-bold text-slate-900">Cases in {syLabel}</h4>
                           {!l.cases?.length ? (
                             <p className="mt-1 text-[12.5px] text-slate-500">None recorded.</p>
                           ) : (
@@ -261,21 +261,21 @@ export default function Learners({
                                 <p className="text-[12.5px] text-slate-500">
                                   {fmtDate(c.date)} · {c.category} {c.status && `(${c.status})`}
                                 </p>
-                                <p className="text-[13px] text-slate-800">{c.summary}</p>
+                                <p className="text-sm text-slate-800">{c.summary}</p>
                               </div>
                             ))
                           )}
                         </div>
 
                         <div className="rounded-lg border border-slate-200/70 border-l-[3px] border-l-[#d97706] bg-[#f4f6f9] p-4">
-                          <h4 className="text-[13px] font-bold text-slate-900">Observations in {syLabel}</h4>
+                          <h4 className="text-sm font-bold text-slate-900">Observations in {syLabel}</h4>
                           {!l.observations?.length ? (
                             <p className="mt-1 text-[12.5px] text-slate-500">None recorded.</p>
                           ) : (
                             l.observations.map((o, i) => (
                               <div key={o.id || i} className="mt-1.5">
                                 {o.date && <p className="text-[12px] text-slate-500">{fmtDate(o.date)}</p>}
-                                <p className="text-[13px] text-slate-800">{o.note}</p>
+                                <p className="text-sm text-slate-800">{o.note}</p>
                               </div>
                             ))
                           )}
@@ -389,7 +389,7 @@ export default function Learners({
                 <button
                   type="submit"
                   disabled={busyId === "add"}
-                  className="w-full cursor-pointer rounded-lg border border-[#f5d08a] bg-[#fff7e6] py-2.5 text-[13px] font-semibold text-[#b45309] transition hover:bg-[#ffedd5] disabled:opacity-60"
+                  className="w-full cursor-pointer rounded-lg border border-[#f5d08a] bg-[#fff7e6] py-2.5 text-sm font-semibold text-[#b45309] transition hover:bg-[#ffedd5] disabled:opacity-60"
                 >
                   {busyId === "add" ? "Adding…" : "Add learner"}
                 </button>
@@ -397,7 +397,7 @@ export default function Learners({
                   type="button"
                   disabled={busyId === "add"}
                   onClick={() => setIsModalOpen(false)}
-                  className="w-full cursor-pointer rounded-lg border border-blue-900/50 bg-white py-2.5 text-[13px] font-semibold text-blue-950 transition hover:bg-slate-50 disabled:opacity-60"
+                  className="w-full cursor-pointer rounded-lg border border-blue-900/50 bg-white py-2.5 text-sm font-semibold text-blue-950 transition hover:bg-slate-50 disabled:opacity-60"
                 >
                   Cancel
                 </button>

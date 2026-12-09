@@ -247,7 +247,7 @@ function Appointment({
           <h1 className="text-[22px] font-bold tracking-tight text-slate-900">
             Schedule
           </h1>
-          <p className="mt-1 max-w-md text-[13px] leading-relaxed text-slate-500">
+          <p className="mt-1 max-w-md text-sm leading-relaxed text-slate-500">
             Book parents, approve their requests, and see which times are open. Parents get a
             message every time.
           </p>
@@ -275,7 +275,7 @@ function Appointment({
                 id="school-year"
                 value={schoolYear}
                 onChange={(e) => setSchoolYear(e.target.value)}
-                className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2 pr-9 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+                className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2 pr-9 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
               >
                 {schoolYears.map((sy) => (
                   <option key={sy} value={sy}>
@@ -309,7 +309,7 @@ function Appointment({
                       setSelectedLearnerId(e.target.value);
                       if (errorMessage) setErrorMessage("");
                     }}
-                    className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20 disabled:bg-slate-50 disabled:text-slate-400"
+                    className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20 disabled:bg-slate-50 disabled:text-slate-400"
                   >
                     <option value="">
                       {normalizedLearners.length === 0
@@ -336,7 +336,7 @@ function Appointment({
                       value={type}
                       disabled={submitting}
                       onChange={(e) => setType(e.target.value)}
-                      className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+                      className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
                     >
                       <option value="Parent conference">Parent conference</option>
                       <option value="Guidance consultation">Guidance consultation</option>
@@ -355,7 +355,7 @@ function Appointment({
                       value={language}
                       disabled={submitting}
                       onChange={(e) => setLanguage(e.target.value)}
-                      className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+                      className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
                     >
                       <option value="English">English</option>
                       <option value="Filipino">Filipino</option>
@@ -378,7 +378,7 @@ function Appointment({
                       setFormDate(e.target.value);
                       if (errorMessage) setErrorMessage("");
                     }}
-                    className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+                    className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
                   />
                 </div>
 
@@ -391,7 +391,7 @@ function Appointment({
                       value={formTime}
                       disabled={submitting}
                       onChange={(e) => setFormTime(e.target.value)}
-                      className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+                      className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
                     >
                       {TIME_SLOTS.map((slot) => (
                         <option key={slot} value={slot}>
@@ -413,7 +413,7 @@ function Appointment({
                     value={venue}
                     disabled={submitting}
                     onChange={(e) => setVenue(e.target.value)}
-                    className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+                    className="w-full appearance-none rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 pr-9 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
                   >
                     <option value="Guidance Office">Guidance Office</option>
                     <option value="Faculty Room">Faculty Room</option>
@@ -453,7 +453,7 @@ function Appointment({
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="cursor-pointer rounded-lg border border-[#f5d08a] bg-[#fff7e6] px-4 py-2.5 text-[13px] font-semibold text-[#b45309] transition hover:bg-[#ffedd5] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
+                  className="cursor-pointer rounded-lg border border-[#f5d08a] bg-[#fff7e6] px-4 py-2.5 text-sm font-semibold text-[#b45309] transition hover:bg-[#ffedd5] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {submitting ? "Scheduling…" : "Schedule and notify parent"}
                 </button>
@@ -476,12 +476,12 @@ function Appointment({
                 type="date"
                 value={agendaDate}
                 onChange={(e) => setAgendaDate(e.target.value)}
-                className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-[13px] font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+                className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium text-slate-800 transition focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
               />
             </div>
 
             {!agendaDate ? (
-              <p className="py-8 text-center text-[13px] text-slate-400">
+              <p className="py-8 text-center text-sm text-slate-400">
                 Pick a date above to view open slots and scheduled conferences.
               </p>
             ) : (
@@ -506,7 +506,7 @@ function Appointment({
                       }`}
                     >
                       <div className="flex items-start gap-5">
-                        <span className="whitespace-nowrap pt-0.5 text-[13px] font-bold text-slate-800">
+                        <span className="whitespace-nowrap pt-0.5 text-sm font-bold text-slate-800">
                           {slot}
                         </span>
 
@@ -555,7 +555,7 @@ function Appointment({
             </div>
 
             {filteredConferences.length === 0 ? (
-              <p className="py-8 text-center text-[13px] text-slate-400">
+              <p className="py-8 text-center text-sm text-slate-400">
                 No conferences scheduled yet.
               </p>
             ) : (
@@ -614,7 +614,7 @@ function Appointment({
             </div>
 
             {filteredNotices.length === 0 ? (
-              <p className="py-8 text-center text-[13px] text-slate-400">
+              <p className="py-8 text-center text-sm text-slate-400">
                 No notices sent yet.
               </p>
             ) : (
@@ -638,7 +638,7 @@ function Appointment({
                     </div>
 
                     {/* Message Body */}
-                    <p className="mt-2.5 text-[13px] leading-relaxed text-slate-800">
+                    <p className="mt-2.5 text-sm leading-relaxed text-slate-800">
                       {notice.message}
                     </p>
                   </article>

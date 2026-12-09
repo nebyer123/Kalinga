@@ -8,20 +8,20 @@ export default function Header({
   onLogout,
 }) {
   return (
-    <header className="w-full bg-blue-900 text-white">
-      <div className="w-full px-6 py-4 sm:px-8">
+    <header className="w-full border-b-[3px] border-amber-500 bg-blue-900 text-white">
+      <div className="w-full px-6 py-3 sm:px-8">
       <div className="flex flex-wrap items-start justify-between gap-4">
     <div className="flex items-center gap-3">
-    <div className="flex h-[53px] w-[53px] shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white p-1">
+    <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white p-1">
        {logoSrc && (  <img src={logoSrc} alt="KALINGA logo"className="h-full w-full object-contain" /> )}
             </div>
-            <h1 className="m-0 text-[28px] font-extrabold leading-[1.1] tracking-[0.08em]">
+            <h1 className="m-0 text-2xl font-extrabold leading-[1.1] tracking-[0.08em]">
               {title}
             </h1>
           </div>
 
           {user && (
-            <div className="ml-auto mt-4 flex shrink-0 items-center justify-end gap-3 text-sm">
+            <div className="ml-auto mt-2 flex shrink-0 items-center justify-end gap-3 text-sm">
               <div className="whitespace-nowrap font-semibold text-slate-200"><div className="text-white">{}</div>{" "}
                 {user.role && `(${user.role})`} </div>
               {onLogout && (
@@ -37,7 +37,7 @@ export default function Header({
           )}
         </div>
 
-        <p className="mt-2 max-w-[900px] text-[13px] text-slate-200">
+        <p className="mt-1 max-w-[900px] text-[13.5px] text-slate-200">
           {subtitle}
         </p>
       </div>
